@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Descobrir - FindNamoro</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/script.js"></script>
+  </head>
+
+  <body class="descobrir-page">
+    <!-- TOPO -->
+    <div class="top-bar">
+      <button class="add-story">+ Add Story</button>
+      <div class="icons">
+        <span>🔍</span>
+        <span>🔔</span>
+
+        <div class="menu-opcoes">
+          <span class="menu-botao">⋮</span>
+          <div class="menu-dropdown">
+            <button onclick="sair()">Sair</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD DE PERFIL -->
+    <div class="card-container" id="cardContainer">
+      <div class="card" id="card">
+        <div class="card-info">
+          <h2>Nome do Usuário</h2>
+          <p>email@email.com</p>
+          <p>Nasceu em: 2003-11-12</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- BARRA INFERIOR -->
+    <nav class="bottom-nav">
+      <span class="nav-btn" onclick="irPara('descobrir.html')">🏠</span>
+      <span class="nav-btn" onclick="irPara('usuarios.html')">👥</span>
+      <span class="nav-btn" onclick="irPara('conversas.html')">💬</span>
+      <span class="nav-btn">👤</span>
+    </nav>
+  </body>
+</html>

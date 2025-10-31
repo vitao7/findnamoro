@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FindNamoro - Conversas</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="conversas-page">
+    <div class="topo-conversas">
+      <button class="voltar" onclick="irPara('descobrir.html')">←</button>
+      <h1>Suas Conversas</h1>
+    </div>
+
+    <p class="subtitulo">
+      Veja quem deu match com você e continue a conversa 💬
+    </p>
+
+    <!-- FILTROS -->
+    <div class="filtros-conversas">
+      <button id="filtroTodos" class="filter-btn ativo">Todos</button>
+      <button id="filtroVoceCurtiu" class="filter-btn">Você curtiu</button>
+      <button id="filtroCurtiramVoce" class="filter-btn">Curtiram você</button>
+      <button id="filtroMatch" class="filter-btn">Match</button>
+    </div>
+
+    <!-- LISTA DE CONVERSAS -->
+    <div id="listaConversas" class="lista-conversas"></div>
+
+    <script src="js/script.js"></script>
+    <script>
+      // === FILTRO FUNCIONAL ===
+      document.addEventListener("DOMContentLoaded", () => {
+        const filtros = document.querySelectorAll(".filter-btn");
+        const lista = document.getElementById("listaConversas");
+
+        filtros.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            filtros.forEach((b) => b.classList.remove("ativo"));
+            btn.classList.add("ativo");
+
+            const tipo = btn.dataset.filter;
+            const conversas = Array.from(
+              lista.querySelectorAll(".conversa-item")
+            );
+
+            conversas.forEach((item) => {
+              if (tipo === "todos") {
+                item.style.display = "flex";
+              } else {
+                item.style.display =
+                  item.dataset.tipo === tipo ? "flex" : "none";
+              }
+            });
+          });
+        });
+      });
+    </script>
+  </body>
+</html>

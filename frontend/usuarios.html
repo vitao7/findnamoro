@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FindNamoro - Usuários</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/script.js"></script>
+  </head>
+
+  <body class="usuarios-page">
+    <div class="users-top-bar">
+      <button class="add-story">+ Adicionar História</button>
+      <div class="icons">
+        <span>🔍</span>
+        <span>🔔</span>
+        <div class="menu-opcoes">
+          <span class="menu-botao">⋮</span>
+          <div class="menu-dropdown">
+            <button onclick="sair()">Sair</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="user-filters">
+      <button class="filter-btn ativo" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="online">Online</button>
+      <button class="filter-btn" data-filter="new">Novos Perfis</button>
+      <button class="filter-btn" data-filter="liked">Quem Curtiu Você</button>
+    </div>
+
+    <div id="userGrid" class="user-grid">
+      <p>Carregando usuários...</p>
+    </div>
+
+    <nav class="bottom-nav">
+      <span class="nav-btn" onclick="irPara('descobrir.html')" title="Início"
+        >🏠</span
+      >
+      <span class="nav-btn" onclick="irPara('usuarios.html')" title="Usuários"
+        >👥</span
+      >
+      <span class="nav-btn" onclick="irPara('conversas.html')" title="Conversas"
+        >💬</span
+      >
+      <span class="nav-btn" title="Perfil">👤</span>
+    </nav>
+  </body>
+</html>

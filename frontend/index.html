@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FindNamoro</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="splash-page">
+    <div class="splash-container">
+      <div class="circle-bg">
+        <div class="circle circle1"></div>
+        <div class="circle circle2"></div>
+        <div class="circle circle3"></div>
+        <div class="circle circle4"></div>
+      </div>
+
+      <div class="logo-area">
+        <h1 class="app-logo">Find<span>Namoro</span></h1>
+        <p class="subtitle">Encontre seu par perfeito 💞</p>
+      </div>
+
+      <div class="btn-group">
+        <button class="btn" onclick="irPara('login.html')">Entrar</button>
+        <button class="btn" onclick="irPara('cadastro.html')">Cadastrar</button>
+      </div>
+    </div>
+
+    <script>
+      function irPara(pagina) {
+        window.location.href = pagina;
+      }
+    </script>
+  </body>
+</html>
